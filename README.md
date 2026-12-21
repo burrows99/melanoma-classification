@@ -12,7 +12,9 @@ models:
 preload_from_hub:
   - burrows99/melanoma-models
 short_description: Gradio app to detect melanoma with EigenCAM explainability
-license: apache-2.0
+license: other
+license_name: mitnc-1.0
+license_link: LICENSE
 ---
 
 # Melanoma Classification
@@ -151,3 +153,7 @@ hf auth login
 # Upload the entire output folder to the repo
 hf upload burrows99/melanoma-models ./output . --repo-type model
 ```
+
+## License
+
+[MITNC-1.0](LICENSE) © Raunak Burrows.
